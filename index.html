@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirrine Games</title>
+<meta name="description" content="Sirrine Games LLC — games by Jonathan Sirrine: Robits, Airtime Paragliding, Dino Street Fighter, and Sirrine School.">
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --card:#151c33; --text:#f2f4ff; --muted:#b9c0dd; --accent:#7dd3fc; --border:#2a3557; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  a { color:var(--accent); }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }
+  .skip { position:absolute; left:-9999px; }
+  .skip:focus { left:1rem; top:1rem; background:var(--card); padding:.5rem 1rem; z-index:1; }
+  header, main, footer { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem; }
+  header { padding-top: 3rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin:0 0 .5rem; letter-spacing:.02em; }
+  .tagline { color:var(--muted); font-size:1.15rem; margin:0; }
+  h2 { margin:2rem 0 1rem; font-size:1.4rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:1rem; list-style:none; margin:0; padding:0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; height:100%; }
+  .card h3 { margin:0 0 .4rem; font-size:1.25rem; }
+  .card p { color:var(--muted); margin:.25rem 0 1rem; }
+  .play { display:inline-block; font-weight:600; text-decoration:none; border:1px solid var(--accent); border-radius:999px; padding:.45rem 1rem; }
+  .play:hover { text-decoration:underline; }
+  footer { color:var(--muted); border-top:1px solid var(--border); margin-top:2rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#games">Skip to games</a>
+<header>
+  <h1>Sirrine Games</h1>
+  <p class="tagline">Games made by Sirrine Games LLC.</p>
+</header>
+<main id="games">
+  <h2>Our games</h2>
+  <ul class="grid">
+    <li><article class="card">
+      <h3>Robits</h3>
+      <p>A turn-based robot tactics game you play in your browser, solo against bots or online with friends.</p>
+      <a class="play" href="https://robits.fun">Play Robits</a>
+      <p><a href="https://sirrinegames.itch.io/robits">Robits on itch.io</a></p>
+    </article></li>
+    <li><article class="card">
+      <h3>Airtime Paragliding</h3>
+      <p>A VR paragliding simulator for Meta Quest, currently in alpha.</p>
+      <a class="play" href="https://jonathansirrine.com/airtime-paragliding/">About Airtime Paragliding</a>
+    </article></li>
+    <li><article class="card">
+      <h3>Dino Street Fighter</h3>
+      <p>A party fighting game: put it on the TV and use phones as controllers.</p>
+      <a class="play" href="https://jonathansirrine.com/dino">Play Dino Street Fighter</a>
+    </article></li>
+    <li><article class="card">
+      <h3>Sirrine School</h3>
+      <p>Learning games for kids: math, reading, science, typing, and more.</p>
+      <a class="play" href="https://sirrine-school-4c20b3093b37.herokuapp.com/">Play Sirrine School</a>
+    </article></li>
+  </ul>
+</main>
+<footer>
+  <p>Sirrine Games LLC</p>
+  <p>Contact: <a href="mailto:sirrineprogramming@gmail.com">sirrineprogramming@gmail.com</a></p>
+</footer>
+</body>
+</html>
